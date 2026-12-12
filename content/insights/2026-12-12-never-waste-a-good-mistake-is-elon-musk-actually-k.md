@@ -1,0 +1,15 @@
+---
+title: "Never waste a good mistake! Is Elon Musk actually killing the Cyber..."
+date: 2026-12-12
+author: "Joe Klein"
+summary: "Never waste a good mistake! Is Elon Musk actually killing the Cybertruck, or is this just another sales strategy? I think it's both, and here's why. In November, Musk announced ..."
+category: "Strategy"
+source: "linkedin"
+linkedinUrl: "https://www.linkedin.com/posts/kleininsight_businessstrategy-marketresearch-businessgrowth-activity-7537395305168691201-GCeX"
+featuredImage: "/assets/insights/2026-12-12-never-waste-a-good-mistake-is-elon-musk-actually-k-cover.jpg"
+draft: false
+layout: layouts/post.njk
+permalink: /insights/never-waste-a-good-mistake-is-elon-musk-actually-k/index.html
+---
+
+Never waste a good mistake! Is Elon Musk actually killing the Cybertruck, or is this just another sales strategy? I think it's both, and here's why. In November, Musk announced that Tesla would end Cybertruck production in 2027. Since then, he's already reconsidered the timeline, Tesla has removed its cheaper models, and they've actually INCREASED the price. Now look at the estimated U.S. sales: 2024: 38,965 2025: 20,237 2026: 11,586 through September (down 28% compared to the same period last year) The Cybertruck clearly hasn't lived up to sales expectations. But did Musk come out and say he completely overestimated market demand for the Cybertruck? Of course not. He announced that Tesla needed the manufacturing space for Cybercab. So not only has he created a sense of urgency to purchase a product that's been struggling to sell, but he's also given us something new to get excited about. And this goes back to my previous post about why I think a Tesla and SpaceX merger could eventually become his next big shiny thing. Even with merger discussions being called off this week, I wouldn't be surprised if that conversation resurfaces. Regardless of your personal opinion of Musk, I would argue that one of the biggest reasons he's become one of the most successful businessmen in American history is his ability to keep us guessing about what he's going to do next. Think about it. How much time do we spend talking about what Musk is going to do versus analyzing what he's actually done? He's exceptionally good at taking what the public could perceive as a mistake and turning it into an entirely new business opportunity. I think more business owners need to develop that skill. You're going to make bad decisions. I've made plenty of them myself. But I think we sometimes get so caught up trying to correct a mistake or prove that our original decision was right that we completely overlook the opportunities that mistake has created. You can't change the decision you made yesterday, but you can certainly change how you capitalize on it today. This is one of the reasons I love what I do. If want to get better at recognizing these opportunities, challenging the way you currently think about business and actually figure out what to do next, let talk. Don't just trust me, talk to my clients. #BusinessStrategy #MarketResearch #BusinessGrowth #Entrepreneurship #Tesla
